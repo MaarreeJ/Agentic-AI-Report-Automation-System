@@ -131,3 +131,8 @@ The runtime measures citation coverage, supported claims, report quality, tokens
 ## Verification status
 
 31 backend tests passed, one opt-in live-provider test skipped. The React production build and Ruff checks passed. A fresh Docker image build and Azure deployment still require verification.
+## Learn the Agentic AI Workflow
+
+New to Agentic AI or LangGraph?
+
+Read our [Beginner-Friendly Agentic Workflow Guide](docs/AGENTIC_AI_WORKFLOW.md) to understand the research process, AI agents, human approval, evidence verification, and report generation.
